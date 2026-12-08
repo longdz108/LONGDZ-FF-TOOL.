@@ -1,24 +1,13 @@
-<manifest xmlns:android="http://android.com"
-    xmlns:tools="http://android.com">
-
-    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
-
-    <application
-        android:theme="@android:style/Theme.Material.Light.NoActionBar"
-        android:label="FF Tool"
-        tools:replace="android:theme">
-
-        <activity
-            android:name=".MainActivity"
-            android:exported="true">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <application android:theme="@android:style/Theme.Material.Light.NoActionBar
+        " android:label="LONGDZ FF TOOL" android:allowBackup="false">
+        <activity android:name=".MainActivity" android:exported="true">
             <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
         </activity>
-
-        <service
-            android:name=".FloatingService"
-            android:exported="false" />
+        <service android:name=".FloatingService" android:exported="false"/>
     </application>
 </manifest>
